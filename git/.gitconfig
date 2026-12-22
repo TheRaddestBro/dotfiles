@@ -10,3 +10,5 @@
   useHttpPath = true
 [credential "https://github.com"]
   useHttpPath = true
+[credential]
+	helper = /mnt/c/Program\\ Files/Git/mingw64/bin/git-credential-manager.exe
