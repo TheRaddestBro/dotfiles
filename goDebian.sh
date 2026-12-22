@@ -15,7 +15,15 @@ echo "Setting up Homebrew..."
 ./brew/setupBrew.sh
 
 echo "Installing Homebrew packages..."
-brew install btop dust fastfetch fd fzf lazygit ripgrep stress tldr eza
+# Homebrew gets added to the path in the zsh profile, so it won't be there just yet.
+brewPath="/home/linuxbrew/.linuxbrew/bin"
+if [ -d "$brewPath" ]; then
+  export HOMEBREW_NO_ANALYTICS=1
+  eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+  brew install btop dust fastfetch fd fzf lazygit ripgrep stress tldr eza
+else
+  echo "Unable to setup Homebrew path for this script"
+fi
 
 if [ -f /usr/bin/snap ]; then
   echo "Refreshing snaps..."
