@@ -20,7 +20,7 @@ brewPath="/home/linuxbrew/.linuxbrew/bin"
 if [ -d "$brewPath" ]; then
   export HOMEBREW_NO_ANALYTICS=1
   eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
-  brew install btop dust fastfetch fd fzf lazygit ripgrep stress tldr eza
+  brew install btop dust fastfetch fd fzf lazygit ripgrep stress tlrc eza
 else
   echo "Unable to setup Homebrew path for this script"
 fi
