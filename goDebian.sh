@@ -32,7 +32,7 @@ fi
 
 echo "Installing APT packages..."
 pushd helpers
-./_installIfExists.sh wget aptitude git cmake debian-goodies stow tmux zsh tree zip unzip powerline tmuxinator sysstat entr powertop
+./_installIfExists.sh aptitude cmake debian-goodies entr git pkg-config ninja-build powerline powertop stow sysstat tmux tmuxinator tree unzip wget zip zsh
 popd
 mkdir -p $HOME/.local/share
 
